@@ -136,6 +136,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0486-predict-the-winner/) | Medium |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0502-ipo](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0502-ipo/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -349,6 +350,7 @@
 | [0191-number-of-1-bits](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0932-beautiful-array/) | Medium |
@@ -384,6 +386,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0023-merge-k-sorted-lists) |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0912-sort-an-array/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/barb4rian/daily-PROBLEMS/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/barb4rian/daily-PROBLEMS/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -525,6 +528,7 @@
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0715-range-module](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0715-range-module/) | Hard |
 | [2080-range-frequency-queries](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2080-range-frequency-queries/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -574,6 +578,7 @@
 | [0162-find-peak-element](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0300-longest-increasing-subsequence](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0633-sum-of-square-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -1036,6 +1041,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [0715-range-module](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0715-range-module/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -1136,6 +1142,7 @@
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -1201,4 +1208,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1201-ugly-number-iii/) | Medium |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
