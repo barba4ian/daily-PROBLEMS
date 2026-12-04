@@ -92,6 +92,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0004-median-of-two-sorted-arrays) |
+| [0016-3sum-closest](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0016-3sum-closest/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0035-search-insert-position) |
@@ -289,6 +290,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0016-3sum-closest](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0016-3sum-closest/) | Medium |
 | [0049-group-anagrams](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0056-merge-intervals/) | Medium |
 | [0147-insertion-sort-list](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0147-insertion-sort-list/) | Medium |
@@ -847,6 +849,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0016-3sum-closest](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0016-3sum-closest/) | Medium |
 | [0042-trapping-rain-water](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0042-trapping-rain-water/) | Hard |
 | [0141-linked-list-cycle](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0141-linked-list-cycle/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0295-find-median-from-data-stream/) | Hard |
