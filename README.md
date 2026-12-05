@@ -657,6 +657,7 @@
 | [0139-word-break](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0139-word-break) |
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [0481-magical-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0481-magical-string/) | Medium |
 | [0482-license-key-formatting](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0520-detect-capital/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -854,6 +855,7 @@
 | [0042-trapping-rain-water](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0042-trapping-rain-water/) | Hard |
 | [0141-linked-list-cycle](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0141-linked-list-cycle/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0481-magical-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0481-magical-string/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
