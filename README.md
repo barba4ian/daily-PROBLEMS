@@ -498,6 +498,7 @@
 | [0355-design-twitter](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0355-design-twitter/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| [0424-longest-repeating-character-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0432-all-oone-data-structure](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1015-smallest-integer-divisible-by-k](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
@@ -663,6 +664,7 @@
 | [0115-distinct-subsequences](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0115-distinct-subsequences/) | Hard |
 | [0139-word-break](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0139-word-break) |
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0424-longest-repeating-character-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0481-magical-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0481-magical-string/) | Medium |
 | [0482-license-key-formatting](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0482-license-key-formatting/) | Easy |
@@ -721,6 +723,7 @@
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0424-longest-repeating-character-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barb4rian/daily-PROBLEMS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
