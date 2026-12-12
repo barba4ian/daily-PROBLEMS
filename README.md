@@ -688,6 +688,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barb4rian/daily-PROBLEMS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -1212,6 +1213,7 @@
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0796-rotate-string/) | Easy |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
@@ -1219,12 +1221,14 @@
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Boyer–Moore String-Search Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1237,6 +1241,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
@@ -1246,6 +1251,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Radix Sort
 | Problem Name | Difficulty |
