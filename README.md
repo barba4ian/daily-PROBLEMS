@@ -610,6 +610,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2080-range-frequency-queries](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2080-range-frequency-queries/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/barb4rian/daily-PROBLEMS/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/barb4rian/daily-PROBLEMS/tree/master/3312-sorted-gcd-pair-queries) |
@@ -700,6 +701,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/barb4rian/daily-PROBLEMS/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2409-count-days-spent-together/) | Easy |
@@ -1218,6 +1220,7 @@
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
 | [0796-rotate-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0796-rotate-string/) | Easy |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
@@ -1226,6 +1229,7 @@
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1233,6 +1237,7 @@
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0686-repeated-string-match](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0686-repeated-string-match/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## Boyer–Moore String-Search Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1246,16 +1251,19 @@
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Radix Sort
 | Problem Name | Difficulty |
