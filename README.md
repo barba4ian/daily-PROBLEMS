@@ -342,6 +342,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0138-copy-list-with-random-pointer](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0138-copy-list-with-random-pointer/) | Medium |
@@ -936,6 +937,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0060-permutation-sequence/) | Hard |
 | [0206-reverse-linked-list](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0206-reverse-linked-list/) | Easy |
