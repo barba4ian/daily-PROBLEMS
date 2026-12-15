@@ -699,6 +699,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/barb4rian/daily-PROBLEMS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1392-longest-happy-prefix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -869,6 +870,7 @@
 | ------- | ------- |
 | [0067-add-binary](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0067-add-binary) |
 | [1441-build-an-array-with-stack-operations](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2043-simple-bank-system](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2043-simple-bank-system/) | Medium |
@@ -946,6 +948,7 @@
 | [0206-reverse-linked-list](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0206-reverse-linked-list/) | Easy |
 | [0233-number-of-digit-one](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0233-number-of-digit-one/) | Hard |
 | [0486-predict-the-winner](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0486-predict-the-winner/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
