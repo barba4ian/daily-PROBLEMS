@@ -678,6 +678,7 @@
 | [0139-word-break](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0139-word-break) |
 | [0214-shortest-palindrome](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0394-decode-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0459-repeated-substring-pattern](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0481-magical-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0481-magical-string/) | Medium |
@@ -951,6 +952,7 @@
 | [0060-permutation-sequence](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0060-permutation-sequence/) | Hard |
 | [0206-reverse-linked-list](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0206-reverse-linked-list/) | Easy |
 | [0233-number-of-digit-one](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0233-number-of-digit-one/) | Hard |
+| [0394-decode-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0394-decode-string/) | Medium |
 | [0486-predict-the-winner](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0486-predict-the-winner/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -985,6 +987,7 @@
 | [0085-maximal-rectangle](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0394-decode-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0394-decode-string/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0739-daily-temperatures](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0739-daily-temperatures/) | Medium |
