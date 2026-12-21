@@ -1,25 +1,36 @@
 class Solution:
     def friendRequests(self, n: int, restrictions: list[list[int]], requests: list[list[int]]) -> list[bool]:
         parent = list(range(n))
-
-        def find(i):
-            while parent[i] != i:
-                parent[i] = i = parent[parent[i]]
-            return i
-
-        friends = [1 << i for i in range(n)]  # friends[b]: the group of leader b, bit i is person i
-        banned = [0] * n  # banned[b]: everyone that group cannot take in
-        for x, y in restrictions:
-            banned[x] |= 1 << y
-            banned[y] |= 1 << x
-
-        result = []
+        rank = [0] * n
+        def find(x):
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+        def unite(a, b):
+            a, b = find(a), find(b)
+            if a == b:
+                return
+            if rank[a] < rank[b]:
+                a, b = b, a
+            parent[b] = a
+            if rank[a] == rank[b]:
+                rank[a] += 1
+        ans = []
         for u, v in requests:
-            u, v = find(u), find(v)
-            ok = not friends[u] & banned[v]  # nobody in one group is banned for the other
+            pu, pv = find(u), find(v)
+            if pu == pv:
+                ans.append(True)
+                continue
+            ok = True
+            for x, y in restrictions:
+                fx, fy = find(x), find(y)
+                if (fx == pu and fy == pv) or (fx == pv and fy == pu):
+                    ok = False
+                    break
             if ok:
-                parent[v] = u  # the two groups join
-                friends[u] |= friends[v]
-                banned[u] |= banned[v]
-            result.append(ok)
-        return result
+                unite(u, v)
+                ans.append(True)
+            else:
+                ans.append(False)
+        return ans
