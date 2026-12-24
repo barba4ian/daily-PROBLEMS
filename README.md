@@ -441,6 +441,7 @@
 | [0223-rectangle-area](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0223-rectangle-area/) | Medium |
 | [0233-number-of-digit-one](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0233-number-of-digit-one/) | Hard |
 | [0263-ugly-number](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0263-ugly-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
@@ -1368,4 +1369,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
