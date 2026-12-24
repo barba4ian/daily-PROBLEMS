@@ -208,6 +208,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2029-stone-game-ix/) | Medium |
 | [2043-simple-bank-system](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2043-simple-bank-system/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2073-time-needed-to-buy-tickets](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2080-range-frequency-queries](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2080-range-frequency-queries/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -830,6 +831,7 @@
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/barb4rian/daily-PROBLEMS/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -1119,6 +1121,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 ## Minimax
 | Problem Name | Difficulty |
