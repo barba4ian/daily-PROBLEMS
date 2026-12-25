@@ -450,6 +450,7 @@
 | [0486-predict-the-winner](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0812-largest-triangle-area](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0836-rectangle-overlap/) | Easy |
@@ -793,6 +794,7 @@
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -870,6 +872,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -897,6 +900,7 @@
 | [0191-number-of-1-bits](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0371-sum-of-two-integers](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
