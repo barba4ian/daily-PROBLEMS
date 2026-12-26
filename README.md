@@ -795,6 +795,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/barb4rian/daily-PROBLEMS/tree/master/0322-coin-change) |
 | [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0994-rotting-oranges](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -834,6 +835,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -873,6 +875,7 @@
 | [0200-number-of-islands](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -1128,6 +1131,7 @@
 | [0089-gray-code](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0089-gray-code/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
@@ -1253,6 +1257,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Tournament Sort
