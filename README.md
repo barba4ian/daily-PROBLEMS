@@ -94,6 +94,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/barb4rian/daily-PROBLEMS/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -284,6 +285,7 @@
 | [3934-smallest-unique-subarray](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/barba4ian/daily-PROBLEMS/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
