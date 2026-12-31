@@ -862,6 +862,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/barba4ian/daily-PROBLEMS/tree/main/2076-process-restricted-friend-requests/) | Hard |
