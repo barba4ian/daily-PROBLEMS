@@ -819,6 +819,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0994-rotting-oranges](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1129-shortest-path-with-alternating-colors](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -859,6 +860,7 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1129-shortest-path-with-alternating-colors](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
