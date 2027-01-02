@@ -157,6 +157,7 @@
 | [0704-binary-search](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0739-daily-temperatures/) | Medium |
 | [0812-largest-triangle-area](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0812-largest-triangle-area/) | Easy |
+| [0815-bus-routes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0815-bus-routes/) | Hard |
 | [0835-image-overlap](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0835-image-overlap/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0877-stone-game](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0877-stone-game/) | Medium |
@@ -541,6 +542,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0432-all-oone-data-structure](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0815-bus-routes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0815-bus-routes/) | Hard |
 | [0952-largest-component-size-by-common-factor](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1015-smallest-integer-divisible-by-k](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
@@ -818,6 +820,7 @@
 | [0463-island-perimeter](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0463-island-perimeter/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0815-bus-routes](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0815-bus-routes/) | Hard |
 | [0994-rotting-oranges](https://github.com/barba4ian/daily-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1129-shortest-path-with-alternating-colors](https://github.com/barba4ian/daily-PROBLEMS/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
